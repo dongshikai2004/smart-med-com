@@ -26,5 +26,5 @@ public:
     QString receiveMessage(QString chatroomID);
 private:
 
-}
+};
 #endif // SOCKET_H
