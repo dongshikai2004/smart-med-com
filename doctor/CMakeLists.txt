@@ -31,6 +31,9 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         profile.h
         socket.cpp
         socket.h
+        contact.h contact.cpp contact.ui
+        prescription.h prescription.cpp prescription.ui
+        profile.h profile.cpp profile.ui
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET doctor APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR

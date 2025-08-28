@@ -37,6 +37,12 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         lookup_case.h
         socket.cpp
         socket.h
+        contact.h contact.cpp contact.ui
+        lookup_case.h lookup_case.cpp lookup_case.ui
+        lookup_doctor.h lookup_doctor.cpp lookup_doctor.ui
+        prescription.h prescription.cpp prescription.ui
+        profile.h profile.cpp profile.ui
+        registration.h registration.cpp registration.ui
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET patient APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR
